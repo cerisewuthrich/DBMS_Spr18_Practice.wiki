@@ -1,0 +1,1 @@
+1.  Create a GitHub account and download what's necessary to use it.
