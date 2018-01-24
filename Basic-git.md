@@ -7,6 +7,6 @@ When you are ready to push your changes, do the following:
 3.  git commit -m "Instantiated 4 Fraction objects"
 4.  git push
 
-[[https://github.com/cerisewuthrich/DBMS_Spr18_Practice/DBMS_Spr18_Practice.wiki/images/gitScreenshot.png]]
+[[https://github.com/cerisewuthrich/DBMS_Spr18_Practice/blob/master/DBMS_Spr18_Practice.wiki/images/gitScreenshot.png]]
 
 Then click on your fork of the repository and select "New Pull Request"
