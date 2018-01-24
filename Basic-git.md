@@ -7,6 +7,6 @@ When you are ready to push your changes, do the following:
 3.  git commit -m "Instantiated 4 Fraction objects"
 4.  git push
 
-![Screenshot](images/gitScreenshot.png)
+[[images/gitScreenshot.png]]
 
 Then click on your fork of the repository and select "New Pull Request"
